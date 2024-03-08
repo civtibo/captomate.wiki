@@ -14,12 +14,16 @@ When you launch the tool, the interface window will look like this.
 You can also select other options like the resolution, brightness, contrast, saturation in this tab.
 
 ## Audio Tab:
+![image](https://github.com/bhushanap/captomate/assets/83635464/3ecbb300-6900-4437-a261-6d5cf0dd75b7)
+
 - Text to Speech ==> Generates Speech from the given text prompt for the audio
 - Upload Audio ==> To use custom audio file
 - Extract from Video ==> Uses audio from the uploaded video file
 - No Audio ==> Incase you do not want any audio
 
 ## Subtitles Tab:
+![image](https://github.com/bhushanap/captomate/assets/83635464/6d0dca52-64e3-48b4-aa0f-cd26511c4442)
+
 - Extract from Audio ==> The captions will be auto generated from the audio file
 - Upload Subtitles ==> Upload custom srt subtitles file for cation
 - No Subtitles ==> Incase you do not want any captions
@@ -27,7 +31,11 @@ You can also select other options like the resolution, brightness, contrast, sat
 *Note: Not all subtitle effects might work properly.
 
 ## Outputs:
+![image](https://github.com/bhushanap/captomate/assets/83635464/aeb29346-00ce-4e5e-bea8-9fb599cca377)
+
 Use this tab to select what files you want to be generated. This can prevent wasting of resources.
+
+![image](https://github.com/bhushanap/captomate/assets/83635464/41f3afea-2754-4a1a-85d7-0284d1c397e1)
 
 ## Preview Subtitles:
 Use this button to get a quick 2 second preview of what your subs will look like before the generation step.
